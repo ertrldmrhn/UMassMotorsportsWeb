@@ -169,11 +169,12 @@ export const events: ClubEvent[] = [
     description: "",
   },
   {
-    title: "Know Your Car Workshop",
+    title: "Spring 2027 Car Show Brainstorm",
     date: "2026-12-04",
-    time: "4:00 PM",
+    time: "4:30 PM",
     location: "TBD",
-    description: "",
+    description:
+      "An open planning session for our Spring 2027 car show. Bring ideas on venue, layout, classes and sponsors. Everyone is welcome, whether or not you've helped run one before.",
   },
   {
     title: "Closing Meet",

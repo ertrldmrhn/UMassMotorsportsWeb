@@ -1,7 +1,7 @@
 import { Maximize2 } from "lucide-react";
 
 export const metadata = {
-  title: "Spring 2027 Car Show Lot Plan",
+  title: "Spring 2027 Car Show Interactive Map",
   description:
     "Interactive 3D plan of the lot layout for the UMass Motorsports Spring 2027 car show: parking rows, show areas and entrances.",
   alternates: { canonical: "/carshow/map" },
@@ -19,16 +19,13 @@ export default function CarShowMapPage() {
   return (
     <div className="max-w-5xl mx-auto px-4 py-8 md:py-10">
       <h1 className="text-3xl md:text-4xl font-bold tracking-tight">
-        Spring 2027 Car Show Lot Plan
+        Spring 2027 Car Show Interactive Map
       </h1>
-      <p className="mt-3 max-w-2xl text-gray-600">
-        Interactive 3D map for the 2027 Spring Car Show.
-      </p>
 
       <div className="relative mt-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
         <iframe
           src="/carshow/spring-2027-lot-plan.html"
-          title="Spring 2027 car show lot plan"
+          title="Spring 2027 car show interactive map"
           className="block w-full h-[70svh] min-h-[380px] max-h-[760px]"
         />
 
@@ -42,7 +39,7 @@ export default function CarShowMapPage() {
           href="/carshow/spring-2027-lot-plan.html"
           target="_blank"
           rel="noopener"
-          aria-label="Open the lot plan full screen"
+          aria-label="Open the interactive map full screen"
           title="Open full screen"
           className="absolute top-3 right-3 grid place-items-center size-10 rounded-lg bg-black/45 text-white backdrop-blur-sm ring-1 ring-white/20 transition hover:bg-black/65 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
         >

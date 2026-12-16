@@ -22,7 +22,7 @@ export default function CarShowMapPage() {
         Spring 2027 Car Show Lot Plan
       </h1>
       <p className="mt-3 max-w-2xl text-gray-600">
-        A working layout. Drag to orbit, scroll to zoom.
+        Interactive 3D map for the 2027 Spring Car Show.
       </p>
 
       <div className="relative mt-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">

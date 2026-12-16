@@ -1,3 +1,5 @@
+import { Maximize2 } from "lucide-react";
+
 export const metadata = {
   title: "Spring 2027 Car Show Lot Plan",
   description:
@@ -23,20 +25,30 @@ export default function CarShowMapPage() {
         A working layout. Drag to orbit, scroll to zoom.
       </p>
 
-      <div className="mt-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+      <div className="relative mt-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
         <iframe
           src="/carshow/spring-2027-lot-plan.html"
           title="Spring 2027 car show lot plan"
           className="block w-full h-[70svh] min-h-[380px] max-h-[760px]"
         />
-      </div>
 
-      <a
-        href="/carshow/spring-2027-lot-plan.html"
-        className="mt-3 inline-block text-sm font-medium text-umass underline underline-offset-2 hover:no-underline"
-      >
-        Open full screen
-      </a>
+        {/*
+          A plain link rather than the Fullscreen API: iOS Safari refuses
+          requestFullscreen() on an iframe, which is exactly the case this
+          control matters most for. Opening the standalone page fills the
+          screen everywhere, and needs no client component.
+        */}
+        <a
+          href="/carshow/spring-2027-lot-plan.html"
+          target="_blank"
+          rel="noopener"
+          aria-label="Open the lot plan full screen"
+          title="Open full screen"
+          className="absolute top-3 right-3 grid place-items-center size-10 rounded-lg bg-black/45 text-white backdrop-blur-sm ring-1 ring-white/20 transition hover:bg-black/65 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+        >
+          <Maximize2 size={18} aria-hidden="true" />
+        </a>
+      </div>
     </div>
   );
 }

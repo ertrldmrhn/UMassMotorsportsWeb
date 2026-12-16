@@ -20,10 +20,7 @@ export default function CarShowMapPage() {
         Spring 2027 Car Show Lot Plan
       </h1>
       <p className="mt-3 max-w-2xl text-gray-600">
-        A working layout of the lot: parking rows, show areas and entrances.
-        Drag to orbit, scroll to zoom, double-click to reset the view. Nothing
-        here is final, so treat it as a starting point for the planning
-        session rather than a finished map.
+        A working layout. Drag to orbit, scroll to zoom.
       </p>
 
       <div className="mt-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
@@ -34,16 +31,12 @@ export default function CarShowMapPage() {
         />
       </div>
 
-      <p className="mt-3 text-sm text-gray-500">
-        Trouble with the embed?{" "}
-        <a
-          href="/carshow/spring-2027-lot-plan.html"
-          className="font-medium text-umass underline underline-offset-2 hover:no-underline"
-        >
-          Open the plan on its own
-        </a>
-        .
-      </p>
+      <a
+        href="/carshow/spring-2027-lot-plan.html"
+        className="mt-3 inline-block text-sm font-medium text-umass underline underline-offset-2 hover:no-underline"
+      >
+        Open full screen
+      </a>
     </div>
   );
 }
